@@ -1,0 +1,5 @@
+model,average_precision,roc_auc
+Logistic regression,0.690003277183773,0.819613014216576
+Gradient boosting,0.681803614188794,0.8123771173623715
+Random forest,0.669780487060442,0.8126512401693889
+Prior baseline,0.304,0.5

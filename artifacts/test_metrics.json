@@ -1,0 +1,14 @@
+{
+  "model": "Logistic regression",
+  "threshold": 0.24143283675571156,
+  "validation_cost": 458,
+  "test_average_precision": 0.6693913893142759,
+  "test_roc_auc": 0.8038934891107078,
+  "test_confusion_matrix": {
+    "true_negatives": 439,
+    "false_positives": 257,
+    "false_negatives": 51,
+    "true_positives": 253
+  },
+  "test_cost": 461
+}
